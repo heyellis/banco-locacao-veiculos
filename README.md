@@ -26,6 +26,8 @@ Perda = valor mensal do veículo ÷ 30 × dias de manutenção sem reserva
 | `banco.sql` | Criação do banco, das tabelas e dados de exemplo |
 | `consultas.sql` | Consulta da perda e comandos de inserir, alterar e eliminar |
 | `modelo.md` | Diagrama do modelo do banco |
+| `relatorios.sql` | Dados completos (100 veículos) e os 4 relatórios (views) |
+| `backup_locacao_veiculos.sql` | Backup completo do banco, pronto pra restaurar |
 
 ## Como rodar
 
